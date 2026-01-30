@@ -5,21 +5,22 @@ firstly we need to create a project foulder. And inside the foulder we need to c
 
 calendar-app/
 │
-├── public/                       # All frontend files served statically
-│   ├── admin.css
-│   ├── home.css
-│   ├── home.html
-│   ├── home.js
-│   ├── index.html               # Admin dashboard
-│   ├── login.html
-│   ├── login.js
-│   ├── script.js
-│   ├── styles.css
-│   └── MU_Building_2_12.jpg     # Background image
+├── public/                        # Frontend (static files)
+│   ├── admin.css                  # Admin dashboard styles
+│   ├── home.css                   # Home page styles
+│   ├── home.html                  # User home page
+│   ├── home.js                    # Home page logic
+│   ├── index.html                 # Admin dashboard UI
+│   ├── login.html                 # Login page
+│   ├── login.js                   # Login logic
+│   ├── script.js                  # Shared frontend JS
+│   ├── styles.css                 # Global styles
+│   └── MU_Building_2_12.jpg        # Background image
 │
-├── server.js                    # All backend logic (Express, MongoDB, Socket.IO)
-├── package.json                 # Project metadata and dependencies
-└── .env                         # Environment variables (Mongo URI, JWT secret, etc)
+├── server.js                      # Backend (Express, MongoDB, Socket.IO)
+├── package.json                   # Project metadata & dependencies
+├── .env                           # Environment variables (Mongo URI, JWT secret)
+└── README.md                      # Project documentation
 
 
 firt to run the codes we need to install some packages and extensions in vscode
